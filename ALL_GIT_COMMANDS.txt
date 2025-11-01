@@ -1,0 +1,61 @@
+# 🚀 Complete Git Commands - Copy & Paste These One by One
+
+## STEP 1: Navigate to Project Directory
+cd "/Users/aryamannain/PYTHON PROJECT SUMMER/Expression detection"
+
+
+## STEP 2: Initialize Git Repository
+git init
+
+
+## STEP 3: Check Current Status (Optional - See what files will be added)
+git status
+
+
+## STEP 4: Add All Files to Git
+git add .
+
+
+## STEP 5: Check What Will Be Committed (Optional)
+git status
+
+
+## STEP 6: Create Your First Commit
+git commit -m "Initial commit: Real-time face expression detection project"
+
+
+## STEP 7: Check Git Log (Optional - See your commit)
+git log
+
+
+## STEP 8: Add Remote Repository
+# IMPORTANT: Replace YOUR_USERNAME and REPO_NAME with your actual GitHub username and repository name
+# Example: git remote add origin https://github.com/aryamannain/face-expression-detection.git
+git remote add origin https://github.com/YOUR_USERNAME/REPO_NAME.git
+
+
+## STEP 9: Rename Branch to Main
+git branch -M main
+
+
+## STEP 10: Push to GitHub
+git push -u origin main
+
+
+## ==========================================
+## AFTER CREATING REPOSITORY ON GITHUB:
+## ==========================================
+## 
+## Before Step 8, you must:
+## 1. Go to https://github.com
+## 2. Click the "+" icon (top right)
+## 3. Click "New repository"
+## 4. Enter repository name (e.g., "face-expression-detection")
+## 5. Choose Public or Private
+## 6. DO NOT initialize with README, .gitignore, or license
+## 7. Click "Create repository"
+## 8. Copy the repository URL shown on the next page
+## 9. Use that URL in Step 8 above
+##
+## ==========================================
+
