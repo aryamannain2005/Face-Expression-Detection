@@ -1,2 +1,0 @@
-cd "/Users/aryamannain/PYTHON PROJECT SUMMER/Expression detection"
-
